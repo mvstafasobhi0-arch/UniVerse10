@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>جامعة UniVerse | الصفحة الرئيسية</title>
+<meta name="description" content="جامعة UniVerse — تعليم متميز، بحث علمي، وخدمات إلكترونية متكاملة للطلاب وأعضاء هيئة التدريس.">
+<meta name="theme-color" content="#5d3f33">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="alternate" hreflang="en" href="en/index.html">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--p:#795547;--d:#4a3128;--dd:#2f1e18;--g:#c8a45c;--bg:#faf8f6;--c:#fff;--t:#2b211d;--m:#7a6d67;--b:#eadfd9;--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Cairo,system-ui,sans-serif;background:var(--bg);color:var(--t);line-height:1.7;animation:in .6s both}
+a{color:inherit;text-decoration:none}img{max-width:100%}
+@keyframes in{from{opacity:0}to{opacity:1}}@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.w{max-width:1240px;margin:auto;padding:0 22px}
+.top{background:var(--dd);color:#e9dcd5;font-size:13px}.top .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:7px}
+.top a{margin-inline-end:18px;opacity:.85;transition:.2s}.top a:hover{opacity:1;color:var(--g)}
+header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.88);backdrop-filter:blur(14px) saturate(1.4);transition:.3s;border-bottom:1px solid var(--b)}
+header.s{box-shadow:0 10px 34px rgba(60,35,25,.14)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;height:78px}
+.lg{display:flex;align-items:center;gap:12px;font-weight:800;font-size:21px;color:var(--d)}.lg img{height:52px}.lg small{display:block;font-size:11px;font-weight:600;color:var(--m);letter-spacing:.5px}
+nav{display:flex;gap:2px;align-items:center}nav>div{position:relative}
+nav>div>a{display:block;padding:10px 14px;font-weight:600;font-size:15px;border-radius:10px;position:relative;transition:.2s}
+nav>div>a::after{content:"";position:absolute;inset-inline:14px;bottom:4px;height:2px;background:var(--g);transform:scaleX(0);transition:.3s}
+nav>div:hover>a{color:var(--p)}nav>div:hover>a::after{transform:scaleX(1)}
+.mg{position:absolute;top:100%;inset-inline-start:0;min-width:240px;background:#fff;border-radius:14px;box-shadow:0 24px 60px rgba(60,35,25,.2);padding:10px;opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s}
+nav>div:hover .mg{opacity:1;visibility:visible;transform:none}.mg a{display:block;padding:9px 14px;border-radius:9px;font-size:14px;transition:.2s}.mg a:hover{background:#f4ece8;color:var(--p);padding-inline-start:20px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,var(--p),var(--d));color:#fff;padding:11px 24px;border-radius:99px;font-weight:700;border:0;cursor:pointer;transition:.3s;font:inherit;font-weight:700}
+.btn:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(121,85,71,.38)}.btn.o{background:transparent;border:2px solid #ffffffaa}.btn.o:hover{background:#fff;color:var(--d)}.btn.g{background:var(--g);color:var(--dd)}
+.bg{display:none;background:none;border:0;font-size:26px;cursor:pointer}
+.hero{position:relative;overflow:hidden;color:#fff;min-height:540px;background:var(--dd)}
+.sl{position:absolute;inset:0;display:flex;align-items:center;opacity:0;visibility:hidden;transition:opacity .9s,visibility .9s}.sl.on{opacity:1;visibility:visible}
+.sl::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 20%,rgba(200,164,92,.35),transparent 45%),radial-gradient(circle at 10% 90%,rgba(255,255,255,.1),transparent 40%),linear-gradient(135deg,var(--d),var(--dd));}
+.sl{background:center/cover no-repeat}
+.sl:nth-child(3){background-image:url(assets/photos/campus-aerial.jpg)}.sl:nth-child(4){background-image:url(assets/photos/campus-exterior.jpg)}.sl:nth-child(5){background-image:url(assets/photos/drone-a.jpg)}
+.sl::before{background:linear-gradient(100deg,rgba(47,30,24,.93) 8%,rgba(74,49,40,.72) 55%,rgba(47,30,24,.45)),radial-gradient(circle at 85% 15%,rgba(200,164,92,.3),transparent 45%)!important}
+.sl.on{animation:kb 14s ease-out both}@keyframes kb{from{background-size:112%}to{background-size:100%}}
+.sl .w{position:relative;z-index:2}.sl .tag{display:inline-block;background:rgba(200,164,92,.2);border:1px solid var(--g);color:var(--g);padding:3px 16px;border-radius:99px;font-size:13px;font-weight:700}
+.sl h1{font-size:clamp(30px,5vw,56px);line-height:1.25;margin:16px 0;max-width:760px;font-weight:800}.sl p{max-width:620px;font-size:18px;opacity:.9;margin-bottom:26px}
+.sl.on .tag,.sl.on h1,.sl.on p,.sl.on .ac{animation:up .8s both}.sl.on h1{animation-delay:.15s}.sl.on p{animation-delay:.3s}.sl.on .ac{animation-delay:.45s}
+.ac{display:flex;gap:12px;flex-wrap:wrap}
+.orb{position:absolute;width:420px;height:420px;border-radius:50%;border:1px solid rgba(200,164,92,.25);inset-inline-start:-120px;bottom:-160px;animation:sp 40s linear infinite}.orb+.orb{width:620px;height:620px;inset-inline-start:-220px;bottom:-260px;animation-duration:60s}
+@keyframes sp{to{transform:rotate(360deg)}}
+.dots{position:absolute;bottom:92px;inset-inline:0;display:flex;justify-content:center;gap:8px;z-index:5}.dots button{width:10px;height:10px;border-radius:99px;border:0;background:#ffffff66;cursor:pointer;transition:.35s}.dots button.on{width:34px;background:var(--g)}
+.qs{margin-top:-64px;position:relative;z-index:10;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px}
+.q{background:var(--c);border-radius:var(--r);padding:22px 16px;text-align:center;box-shadow:0 14px 40px rgba(60,35,25,.12);transition:.35s;border:1px solid var(--b)}
+.q:hover{transform:translateY(-8px);box-shadow:0 24px 50px rgba(93,63,51,.22);border-color:var(--g)}.q i{font-style:normal;display:grid;place-items:center;width:58px;height:58px;margin:0 auto 12px;border-radius:16px;background:linear-gradient(135deg,#f4ece8,#ead9d0);font-size:27px;transition:.35s}.q:hover i{background:var(--p);transform:rotate(-6deg) scale(1.08)}
+.q b{display:block}.q small{color:var(--m);font-size:12.5px}
+section{padding:78px 0}.sh{display:flex;justify-content:space-between;align-items:end;margin-bottom:34px;gap:12px;flex-wrap:wrap}
+.sh h2{font-size:32px;font-weight:800;color:var(--d);position:relative}.sh h2::after{content:"";display:block;width:60px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--g),var(--p));margin-top:10px}.sh a{color:var(--p);font-weight:700}.sh a:hover{text-decoration:underline}
+.st{background:linear-gradient(135deg,var(--d),var(--dd));color:#fff;padding:64px 0}.sg{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:24px;text-align:center}
+.sg b{display:block;font-size:48px;font-weight:800;color:var(--g)}.sg span{opacity:.85}
+.fg{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+.f{background:var(--c);border:1px solid var(--b);border-radius:var(--r);padding:26px;transition:.4s;position:relative;overflow:hidden}.f::before{content:"";position:absolute;inset-inline:0;top:0;height:4px;background:linear-gradient(90deg,var(--g),var(--p));transform:scaleX(0);transition:.4s;transform-origin:right}
+.f:hover{transform:translateY(-8px);box-shadow:0 22px 46px rgba(93,63,51,.16)}.f:hover::before{transform:scaleX(1)}.f i{font-style:normal;font-size:34px}.f h3{margin:10px 0 4px}.f p{color:var(--m);font-size:14px}
+.ng{display:grid;grid-template-columns:2fr 1fr;gap:26px}.nl{display:grid;gap:16px}
+.n{display:flex;gap:16px;background:var(--c);border:1px solid var(--b);border-radius:var(--r);padding:16px;transition:.35s}.n:hover{transform:translateX(-6px);box-shadow:0 14px 34px rgba(93,63,51,.14)}
+.n .d{flex:none;width:76px;height:76px;border-radius:16px;background:linear-gradient(135deg,var(--p),var(--d));color:#fff;display:grid;place-content:center;text-align:center;line-height:1.1}.n .d b{font-size:26px}.n .d small{font-size:12px;opacity:.85}
+.n h3{font-size:17px;margin-bottom:4px}.n p{color:var(--m);font-size:14px}
+.ev{background:var(--c);border:1px solid var(--b);border-radius:var(--r);padding:24px}.ev h3{margin-bottom:12px}.ev a{display:flex;gap:12px;padding:12px 0;border-bottom:1px dashed var(--b);transition:.2s}.ev a:hover{padding-inline-start:8px;color:var(--p)}.ev b{color:var(--g);min-width:54px}
+.rs{background:linear-gradient(135deg,#f4ece8,#fff);border:1px solid var(--b);border-radius:28px;padding:44px;display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:center}.rs h2{font-size:30px;color:var(--d);margin-bottom:10px}.rs p{color:var(--m);margin-bottom:20px}
+.rm{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.rm div{background:#fff;border-radius:16px;padding:18px 8px;text-align:center;border:1px solid var(--b)}.rm b{display:block;font-size:30px;color:var(--p)}.rm span{font-size:12.5px;color:var(--m)}
+footer{background:var(--dd);color:#d8c9c1;padding:60px 0 24px}.fc{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:34px}footer h4{color:#fff;margin-bottom:14px}footer a{display:block;padding:4px 0;opacity:.8;transition:.2s}footer a:hover{opacity:1;color:var(--g);padding-inline-start:6px}
+.cp{border-top:1px solid #ffffff1f;margin-top:36px;padding-top:20px;font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i,0)*80ms)}.rv.on{opacity:1;transform:none}
+#up{position:fixed;bottom:22px;inset-inline-start:22px;width:48px;height:48px;border-radius:50%;border:0;background:var(--p);color:#fff;font-size:20px;cursor:pointer;opacity:0;pointer-events:none;transition:.3s;z-index:70;box-shadow:0 10px 24px rgba(93,63,51,.4)}#up.on{opacity:1;pointer-events:auto}
+#pb{position:fixed;top:0;inset-inline:0;height:3px;background:linear-gradient(90deg,var(--g),var(--p));transform:scaleX(0);transform-origin:right;z-index:99}
+@media(max-width:960px){.bg{display:block}nav{position:fixed;inset:0 0 0 auto;width:300px;max-width:85vw;background:#fff;flex-direction:column;align-items:stretch;padding:80px 18px;transform:translateX(100%);transition:.35s;overflow:auto;box-shadow:-20px 0 50px #0003}nav.o{transform:none}.mg{position:static;opacity:1;visibility:visible;transform:none;box-shadow:none;padding:0 12px}.hd>.btn{display:none}.ng,.rs{grid-template-columns:1fr}.fc{grid-template-columns:1fr 1fr}.rs{padding:26px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+.fd{background:var(--c);border:1px solid var(--b);border-radius:28px;padding:34px;box-shadow:0 20px 50px rgba(60,35,25,.1)}
+.fd h2{font-size:28px;color:var(--d);margin-bottom:6px}.fd p{color:var(--m);margin-bottom:16px}
+.sb{display:flex;gap:10px;background:var(--bg);border:2px solid var(--b);border-radius:99px;padding:6px 6px 6px 18px;transition:.25s}.sb:focus-within{border-color:var(--p);box-shadow:0 0 0 5px rgba(121,85,71,.14)}.sb input{flex:1;border:0;background:none;font:inherit;font-size:17px;outline:0;color:var(--t)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.chips button{border:1px solid var(--b);background:#fff;border-radius:99px;padding:6px 16px;font:inherit;font-size:14px;cursor:pointer;transition:.25s}.chips button:hover,.chips button.on{background:var(--p);color:#fff;border-color:var(--p);transform:translateY(-2px)}
+.res{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-top:8px}.res a{display:flex;gap:12px;align-items:center;padding:14px;border:1px solid var(--b);border-radius:14px;background:#fff;transition:.3s;animation:up .4s both}.res a:hover{transform:translateY(-4px);border-color:var(--g);box-shadow:0 12px 26px rgba(93,63,51,.14)}.res i{font-style:normal;font-size:24px}.res small{display:block;color:var(--m)}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:14px}.gal a{position:relative;overflow:hidden;border-radius:20px;display:block}.gal a:nth-child(1){grid-column:span 2;grid-row:span 2}.gal a:nth-child(4){grid-column:span 2}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.8,.2,1)}.gal a:hover img{transform:scale(1.12)}.gal span{position:absolute;inset:auto 0 0;padding:44px 18px 16px;color:#fff;font-weight:700;background:linear-gradient(transparent,rgba(30,18,14,.85));transform:translateY(40%);opacity:0;transition:.4s}.gal a:hover span{transform:none;opacity:1}
+.rg{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px}.rc{background:var(--c);border-radius:22px;overflow:hidden;border:1px solid var(--b);transition:.4s}.rc:hover{transform:translateY(-10px);box-shadow:0 28px 56px rgba(93,63,51,.2)}.rc div{height:190px;overflow:hidden}.rc img{width:100%;height:100%;object-fit:cover;transition:transform .9s}.rc:hover img{transform:scale(1.1)}.rc section{padding:20px}.rc small{color:var(--g);font-weight:700}.rc h3{margin:6px 0;font-size:18px}.rc p{color:var(--m);font-size:14px}
+.tl{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;counter-reset:s;position:relative}.tl div{position:relative;background:var(--c);border:1px solid var(--b);border-radius:20px;padding:26px 20px;counter-increment:s;transition:.35s}.tl div:hover{transform:translateY(-6px);border-color:var(--g)}.tl div::before{content:counter(s);display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,var(--g),var(--p));color:#fff;font-weight:800;font-size:20px;margin-bottom:12px}.tl p{color:var(--m);font-size:14px}
+.tt{background:linear-gradient(135deg,#f4ece8,#fff);border-radius:28px;padding:48px;text-align:center;position:relative;min-height:230px}.tt blockquote{display:none;font-size:22px;max-width:760px;margin:auto;animation:up .6s both}.tt blockquote.on{display:block}.tt cite{display:block;margin-top:16px;color:var(--p);font-style:normal;font-weight:700}
+.fq details{background:var(--c);border:1px solid var(--b);border-radius:16px;margin-bottom:12px;padding:6px 20px;transition:.3s}.fq details[open]{border-color:var(--g);box-shadow:0 10px 26px rgba(93,63,51,.1)}.fq summary{cursor:pointer;font-weight:700;padding:14px 0;list-style:none;display:flex;justify-content:space-between}.fq summary::after{content:"+";font-size:24px;color:var(--p);transition:.3s}.fq details[open] summary::after{transform:rotate(45deg)}.fq p{color:var(--m);padding-bottom:16px}
+.cta{background:linear-gradient(135deg,var(--d),var(--dd));color:#fff;border-radius:32px;padding:56px;text-align:center;position:relative;overflow:hidden}.cta::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(rgba(200,164,92,.35),transparent 70%);inset-inline-end:-120px;top:-160px}.cta h2{font-size:34px;margin-bottom:10px}.cta p{opacity:.85;margin-bottom:24px}
+.nws{display:flex;gap:8px;max-width:420px;margin-top:14px}.nws input{flex:1;padding:11px 16px;border-radius:99px;border:0;font:inherit}.nws button{padding:0 20px}
+.fab{position:fixed;inset-inline-end:0;top:46%;z-index:65;display:grid;gap:6px}.fab a{background:var(--p);color:#fff;padding:12px 16px;border-radius:14px 0 0 14px;font-weight:700;font-size:14px;transition:.3s;box-shadow:-6px 6px 20px rgba(60,35,25,.25)}.fab a:hover{padding-inline:26px;background:var(--g);color:var(--dd)}[dir=rtl] .fab a{border-radius:0 14px 14px 0}[dir=rtl] .fab{inset-inline-end:auto;inset-inline-start:0}
+.skip{position:absolute;inset-inline-start:10px;top:-60px;background:#fff;padding:10px 16px;border-radius:10px;z-index:200}.skip:focus{top:10px}
+:focus-visible{outline:3px solid var(--g);outline-offset:3px}
+@media(max-width:900px){.gal{grid-template-columns:1fr 1fr}.gal a:nth-child(1),.gal a:nth-child(4){grid-column:span 2}.fab{display:none}.tt{padding:28px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a><div id="pb"></div>
+<div class="top"><div class="w"><div><a href="about.html">عن الجامعة</a><a href="directory.html">دليل الجامعة</a><a href="contact.html">اتصل بنا</a></div><div><a href="en/index.html">English</a><a href="search.html">🔍 بحث</a></div></div></div>
+<header id="h"><div class="w hd">
+<a class="lg" href="index.html"><img src="assets/logo.svg" alt="UniVerse" onerror="this.style.display='none'"><span>جامعة UniVerse<small>UNIVERSE UNIVERSITY</small></span></a>
+<button class="bg" id="bg" aria-label="القائمة">☰</button>
+<nav id="nv">
+<div><a href="about.html">الجامعة</a><div class="mg"><a href="about.html">نبذة عن الجامعة</a><a href="campus-life.html">الحياة الجامعية</a><a href="campus-map.html">خريطة الحرم</a><a href="tour.html">جولة افتراضية</a></div></div>
+<div><a href="faculties.html">الكليات والأقسام</a><div class="mg"><a href="faculties.html">جميع الكليات</a><a href="programs.html">البرامج الدراسية</a><a href="courses.html">المقررات</a></div></div>
+<div><a href="admission.html">القبول</a><div class="mg"><a href="apply.html">التقديم الإلكتروني</a><a href="admission.html">شروط القبول</a><a href="calc.html">حاسبة المصروفات</a></div></div>
+<div><a href="research.html">البحث العلمي</a><div class="mg"><a href="research.html">المراكز البحثية</a><a href="directory.html">أعضاء هيئة التدريس</a></div></div>
+<div><a href="lms.html">الطلاب</a><div class="mg"><a href="lms.html">بوابة الطالب LMS</a><a href="lms.html#reg">تسجيل المواد</a><a href="calendar.html">التقويم الأكاديمي</a><a href="planner.html">المخطط الدراسي</a></div></div>
+<div><a href="news.html">الأخبار</a></div>
+</nav>
+<a class="btn" href="lms.html">🔐 تسجيل الدخول</a>
+</div></header>
+
+<div class="hero" id="hero"><div class="orb"></div><div class="orb"></div>
+<div class="sl on"><div class="w"><span class="tag">التقديم مفتوح</span><h1>مستقبلك يبدأ من جامعة UniVerse</h1><p>تعليم أكاديمي متميز، بيئة بحثية محفّزة، ومنظومة إلكترونية متكاملة تخدم الطالب وعضو هيئة التدريس.</p><div class="ac"><a class="btn g" href="apply.html">قدّم الآن</a><a class="btn o" href="programs.html">استعرض البرامج</a></div></div></div>
+<div class="sl"><div class="w"><span class="tag">بوابة الطالب</span><h1>سجّل موادك واختر سكشنك في دقائق</h1><p>نظام تسجيل ذكي يوضّح المقررات المتاحة وغير المتاحة بالألوان، ويراعي المتطلبات السابقة والحد الأقصى للساعات.</p><div class="ac"><a class="btn g" href="lms.html#reg">سجّل موادك</a><a class="btn o" href="lms.html">ادخل إلى LMS</a></div></div></div>
+<div class="sl"><div class="w"><span class="tag">للدكاترة والإدارة</span><h1>أدوات حديثة لأعضاء هيئة التدريس</h1><p>ارفع المحاضرات، تابع درجات طلابك، وأدر الواجبات والإعلانات من مكان واحد.</p><div class="ac"><a class="btn g" href="lms.html">بوابة أعضاء هيئة التدريس</a><a class="btn o" href="research.html">البحث العلمي</a></div></div></div>
+<div class="dots" id="dots"></div></div>
+
+<div class="w"><div class="qs">
+<a class="q rv" style="--i:0" href="lms.html"><i>🎓</i><b>بوابة الطالب</b><small>المواد والدرجات</small></a>
+<a class="q rv" style="--i:1" href="lms.html#reg"><i>📝</i><b>تسجيل المواد</b><small>اختر مقررك وسكشنك</small></a>
+<a class="q rv" style="--i:2" href="lms.html"><i>👨‍🏫</i><b>أعضاء هيئة التدريس</b><small>ملفات ودرجات</small></a>
+<a class="q rv" style="--i:3" href="apply.html"><i>📨</i><b>التقديم الإلكتروني</b><small>للطلاب الجدد</small></a>
+<a class="q rv" style="--i:4" href="calendar.html"><i>🗓️</i><b>التقويم الأكاديمي</b><small>المواعيد المهمة</small></a>
+<a class="q rv" style="--i:5" href="paperless.html"><i>📄</i><b>الخدمات الإلكترونية</b><small>طلبات وشهادات</small></a>
+</div></div>
+
+<section><div class="w"><div class="sh"><h2>الكليات والأقسام</h2><a href="faculties.html">عرض الكل ←</a></div><div class="fg">
+<a class="f rv" style="--i:0" href="faculties.html"><i>💻</i><h3>هندسة الحاسب</h3><p>أنظمة مدمجة، ذكاء اصطناعي، وشبكات.</p></a>
+<a class="f rv" style="--i:1" href="faculties.html"><i>🧠</i><h3>علوم الحاسب</h3><p>خوارزميات، تعلّم آلة، وهندسة برمجيات.</p></a>
+<a class="f rv" style="--i:2" href="faculties.html"><i>🗄️</i><h3>نظم المعلومات</h3><p>تحليل بيانات وأنظمة الأعمال.</p></a>
+<a class="f rv" style="--i:3" href="faculties.html"><i>⚡</i><h3>هندسة الكهرباء</h3><p>قوى، اتصالات، وتحكم آلي.</p></a>
+<a class="f rv" style="--i:4" href="faculties.html"><i>⚙️</i><h3>الهندسة الميكانيكية</h3><p>تصميم، تصنيع، وطاقة.</p></a>
+<a class="f rv" style="--i:5" href="faculties.html"><i>🏗️</i><h3>الهندسة المدنية</h3><p>إنشاءات، طرق، وإدارة مشروعات.</p></a>
+</div></div></section>
+
+<div class="st"><div class="w sg">
+<div><b data-c="6">0</b><span>أقسام علمية</span></div><div><b data-c="4">0</b><span>مستويات دراسية</span></div><div><b data-c="120" data-p="+">0</b><span>مقرر دراسي</span></div><div><b data-c="140">0</b><span>ساعة معتمدة للتخرج</span></div>
+</div></div>
+
+<section><div class="w"><div class="sh"><h2>آخر الأخبار والفعاليات</h2><a href="news.html">كل الأخبار ←</a></div><div class="ng">
+<div class="nl">
+<a class="n rv" href="news-1.html"><div class="d"><b>16</b><small>ديسمبر</small></div><div><h3>فتح باب التسجيل الإلكتروني للفصل الدراسي</h3><p>تعرّف على خطوات تسجيل المواد واختيار السكاشن عبر بوابة الطالب.</p></div></a>
+<a class="n rv" style="--i:1" href="news-2.html"><div class="d"><b>12</b><small>ديسمبر</small></div><div><h3>إعلان جداول الامتحانات النهائية</h3><p>الجداول متاحة الآن بالقاعات والمواعيد.</p></div></a>
+<a class="n rv" style="--i:2" href="news-3.html"><div class="d"><b>08</b><small>ديسمبر</small></div><div><h3>مؤتمر الجامعة السنوي للبحث العلمي</h3><p>دعوة لأعضاء هيئة التدريس والباحثين للمشاركة.</p></div></a>
+</div>
+<div class="ev rv"><h3>📅 فعاليات قادمة</h3><a href="calendar.html"><b>20 ديسمبر</b><span>آخر موعد للحذف والإضافة</span></a><a href="calendar.html"><b>05 يناير</b><span>بدء الامتحانات النهائية</span></a><a href="calendar.html"><b>25 يناير</b><span>إجازة نصف العام</span></a><a href="events.html" style="display:none"></a></div>
+</div></div></section>
+
+<section style="padding-top:0"><div class="w"><div class="rs rv"><div><h2>البحث العلمي وأعضاء هيئة التدريس</h2><p>بروفايل بحثي لكل عضو هيئة تدريس: الأبحاث، الاقتباسات، الجوائز، والمؤتمرات في مكان واحد.</p><a class="btn" href="directory.html">تصفّح الدليل</a></div><div class="rm"><div><b data-c="31">0</b><span>بحث منشور</span></div><div><b data-c="169">0</b><span>اقتباس</span></div><div><b data-c="8">0</b><span>H-index</span></div></div></div></div></section>
+
+<section id="main"><div class="w"><div class="fd rv"><h2>ابحث عن برنامج أو خدمة</h2><p>اكتب اسم برنامج، قسم، أو خدمة — أو اختر من التصنيفات.</p><div class="sb"><span style="font-size:20px;align-self:center">🔍</span><input id="fq" placeholder="مثال: ذكاء اصطناعي، تسجيل المواد، التقديم…" aria-label="بحث"></div><div class="chips" id="fc"></div><div class="res" id="fr"></div></div></div></section>
+<section style="padding-top:0"><div class="w"><div class="sh"><h2>قصص بحثية</h2><a href="research.html">كل الأبحاث ←</a></div><div class="rg">
+<a class="rc rv" href="research.html"><div><img loading="lazy" src="assets/photos/lab.jpg" alt=""></div><section><small>ذكاء اصطناعي</small><h3>معالجة اللغة العربية بالتعلّم العميق</h3><p>فريق بحثي يطوّر نماذج لفهم النصوص العربية.</p></section></a>
+<a class="rc rv" style="--i:1" href="research.html"><div><img loading="lazy" src="assets/photos/math.jpg" alt=""></div><section><small>رياضيات تطبيقية</small><h3>نمذجة الشبكات الذكية للطاقة</h3><p>تحسين استهلاك الكهرباء بخوارزميات حديثة.</p></section></a>
+<a class="rc rv" style="--i:2" href="research.html"><div><img loading="lazy" src="assets/photos/drone-b.jpg" alt=""></div><section><small>هندسة مدنية</small><h3>مدن مستدامة ومبانٍ موفّرة للطاقة</h3><p>دراسات ميدانية على مواد بناء صديقة للبيئة.</p></section></a>
+</div></div></section>
+<section style="background:#fff"><div class="w"><div class="sh"><h2>الحياة الجامعية</h2><a href="campus-life.html">اكتشف المزيد ←</a></div><div class="gal">
+<a class="rv" href="campus-life.html"><img loading="lazy" src="assets/photos/campus-aerial.jpg" alt=""><span>الحرم الجامعي</span></a><a class="rv" style="--i:1" href="campus-life.html"><img loading="lazy" src="assets/photos/life-lab.jpg" alt=""><span>المعامل</span></a><a class="rv" style="--i:2" href="campus-life.html"><img loading="lazy" src="assets/photos/life-library.jpg" alt=""><span>المكتبة</span></a><a class="rv" style="--i:3" href="campus-life.html"><img loading="lazy" src="assets/photos/graduation.jpg" alt=""><span>حفل التخرج</span></a><a class="rv" style="--i:4" href="campus-life.html"><img loading="lazy" src="assets/photos/life-talk.jpg" alt=""><span>الندوات</span></a><a class="rv" style="--i:5" href="campus-life.html"><img loading="lazy" src="assets/photos/lecture.jpg" alt=""><span>المحاضرات</span></a>
+</div></div></section>
+<section><div class="w"><div class="sh"><h2>خطوات الالتحاق</h2><a href="admission.html">شروط القبول ←</a></div><div class="tl">
+<div class="rv"><h3>قدّم إلكترونياً</h3><p>املأ نموذج التقديم وارفع مستنداتك.</p></div><div class="rv" style="--i:1"><h3>راجع القبول</h3><p>تابع حالة طلبك من حسابك.</p></div><div class="rv" style="--i:2"><h3>سدّد الرسوم</h3><p>ادفع إلكترونياً حسب الساعات المعتمدة.</p></div><div class="rv" style="--i:3"><h3>سجّل موادك</h3><p>اختر المقررات والسكاشن من بوابة الطالب.</p></div>
+</div></div></section>
+<section style="padding-top:0"><div class="w"><div class="sh"><h2>ماذا يقول طلابنا</h2></div><div class="tt rv" id="tt"><blockquote class="on">“نظام التسجيل واضح وبيوريني مواد كل ترم من غير لخبطة.”<cite>طالب — هندسة الحاسب</cite></blockquote><blockquote>“رفع المحاضرات ومتابعة الدرجات بقى أسهل بكتير.”<cite>عضو هيئة تدريس</cite></blockquote><blockquote>“الحياة الجامعية والمعامل على مستوى ممتاز.”<cite>طالبة — علوم الحاسب</cite></blockquote></div></div></section>
+<section style="padding-top:0"><div class="w fq"><div class="sh"><h2>أسئلة شائعة</h2></div>
+<details class="rv"><summary>كيف أسجّل موادي؟</summary><p>من بوابة الطالب › تسجيل المواد: اختر المقرر ثم السكشن المناسب، ويُعتمد التسجيل من الإدارة.</p></details>
+<details class="rv"><summary>ما الحد الأقصى للساعات؟</summary><p>الحد الأدنى 12 ساعة والأقصى 18، ويصل إلى 21 إذا كان معدلك أعلى من 3.</p></details>
+<details class="rv"><summary>هل أقدر أعيد مادة رسبت فيها؟</summary><p>نعم، ويُحتسب تقديرها بحد أقصى B وفق اللائحة. وتحسين الدرجة متاح لتقديري C وD فقط.</p></details>
+<details class="rv"><summary>كيف أتواصل مع الدعم؟</summary><p>من صفحة <a href="contact.html" style="color:var(--p);font-weight:700">اتصل بنا</a>.</p></details>
+</div></section>
+<section style="padding-top:0"><div class="w"><div class="cta rv"><h2>جاهز تبدأ رحلتك الأكاديمية؟</h2><p>قدّم الآن واحجز مقعدك في الفصل القادم.</p><div class="ac" style="justify-content:center"><a class="btn g" href="apply.html">قدّم الآن</a><a class="btn o" href="contact.html">تحدّث معنا</a></div></div></div></section>
+<div class="fab"><a href="apply.html">📨 قدّم</a><a href="tour.html">🏛️ زُر الحرم</a><a href="contact.html">💬 تواصل</a></div>
+<footer><div class="w"><div class="fc">
+<div><h4>جامعة UniVerse</h4><p style="opacity:.8;font-size:14px">رؤية أكاديمية حديثة وخدمات رقمية متكاملة لطلابنا وأعضاء هيئة التدريس.</p><form class="nws" onsubmit="event.preventDefault();this.innerHTML='<b style=color:#c8a45c>شكراً! تم الاشتراك ✓</b>'"><input type="email" required placeholder="بريدك للنشرة" aria-label="email"><button class="btn g">اشترك</button></form></div>
+<div><h4>الجامعة</h4><a href="about.html">عن الجامعة</a><a href="faculties.html">الكليات</a><a href="research.html">البحث العلمي</a></div>
+<div><h4>الطلاب</h4><a href="lms.html">بوابة الطالب</a><a href="lms.html#reg">تسجيل المواد</a><a href="calendar.html">التقويم</a></div>
+<div><h4>تواصل معنا</h4><a href="contact.html">اتصل بنا</a><a href="campus-map.html">الموقع على الخريطة</a><a href="legal.html">السياسات</a></div>
+</div><div class="cp"><span>© 2026 جامعة UniVerse. جميع الحقوق محفوظة.</span><span>تصميم وتطوير UniVerse</span></div></div></footer>
+<button id="up" aria-label="أعلى">↑</button>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const sl=$$('.sl'),dots=$('#dots');let cur=0,tm;
+sl.forEach((_,i)=>{const b=document.createElement('button');b.setAttribute('aria-label','شريحة '+(i+1));b.onclick=()=>go(i);dots.append(b)});
+function go(i){cur=(i+sl.length)%sl.length;sl.forEach((s,j)=>s.classList.toggle('on',j==cur));[...dots.children].forEach((d,j)=>d.classList.toggle('on',j==cur));clearInterval(tm);tm=setInterval(()=>go(cur+1),6500)}go(0);
+$('#hero').onmouseenter=()=>clearInterval(tm);$('#hero').onmouseleave=()=>go(cur);
+$('#bg').onclick=()=>$('#nv').classList.toggle('o');
+addEventListener('scroll',()=>{const y=scrollY,m=document.documentElement.scrollHeight-innerHeight;$('#pb').style.transform='scaleX('+(y/m)+')';$('#h').classList.toggle('s',y>20);$('#up').classList.toggle('on',y>600)},{passive:true});
+$('#up').onclick=()=>scrollTo({top:0});
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(!x.isIntersecting)return;const e=x.target;e.classList.add('on');if(e.dataset.c){const to=+e.dataset.c;let s;const f=t=>{s=s||t;const p=Math.min((t-s)/1600,1);e.textContent=Math.round(to*(1-Math.pow(1-p,3)))+(p==1&&e.dataset.p||'');if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)}io.unobserve(e)}),{threshold:.25});
+$$('.rv,[data-c]').forEach(e=>io.observe(e));
+
+const D=[['💻','هندسة الحاسب','برنامج','faculties.html'],['🧠','علوم الحاسب','برنامج','faculties.html'],['🗄️','نظم المعلومات','برنامج','faculties.html'],['⚡','هندسة الكهرباء','برنامج','faculties.html'],['⚙️','الهندسة الميكانيكية','برنامج','faculties.html'],['🏗️','الهندسة المدنية','برنامج','faculties.html'],['🤖','الذكاء الاصطناعي','مقرر','courses.html'],['📝','تسجيل المواد','خدمة','lms.html#reg'],['🎓','بوابة الطالب LMS','خدمة','lms.html'],['📨','التقديم الإلكتروني','قبول','apply.html'],['💰','حاسبة المصروفات','قبول','calc.html'],['🗓️','التقويم الأكاديمي','خدمة','calendar.html'],['🔬','المراكز البحثية','بحث','research.html'],['👨‍🏫','دليل أعضاء هيئة التدريس','بحث','directory.html'],['🗺️','خريطة الحرم','الجامعة','campus-map.html']];
+const T=['الكل','برنامج','مقرر','خدمة','قبول','بحث','الجامعة'];let ct='الكل';
+const fc=$('#fc'),fr=$('#fr'),fq=$('#fq');
+T.forEach(t=>{const b=document.createElement('button');b.textContent=t;b.onclick=()=>{ct=t;draw()};fc.append(b)});
+function draw(){[...fc.children].forEach(b=>b.classList.toggle('on',b.textContent==ct));const q=fq.value.trim();fr.innerHTML=D.filter(d=>(ct=='الكل'||d[2]==ct)&&(!q||d[1].includes(q)||d[2].includes(q))).map((d,i)=>`<a href="${d[3]}" style="animation-delay:${i*40}ms"><i>${d[0]}</i><span><b>${d[1]}</b><small>${d[2]}</small></span></a>`).join('')||'<p style="color:var(--m)">لا نتائج مطابقة</p>'}
+fq.oninput=draw;draw();
+const qs=$$('#tt blockquote');let qi=0;setInterval(()=>{qs[qi].classList.remove('on');qi=(qi+1)%qs.length;qs[qi].classList.add('on')},5500);
+</script>
+</body>
+</html>
